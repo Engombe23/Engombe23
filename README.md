@@ -1,12 +1,28 @@
 <h1 align="center">Hi there👋, I'm Engombe😀</h1>
 <h2>About Me</h2>
-<ul>
-  <li>An aspiring <strong>software developer</strong>👨‍💻</li>
-  <li>A <strong>Computing🖥</strong> and <strong>IT</strong> student👨‍🎓 at Birmingham City University🎓</li>
-  <li>Connect with me on <a href="https://linkedin.com/in/https://www.linkedin.com/in/engombelokanga" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/engombelokanga" height="30" width="40" /></a> and
-<a href="https://instagram.com/code.engombe" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="code.engombe" height="30" width="40" /></a> as I document my journey in <strong>tech</strong> from <strong>university</strong> to <strong>business</strong></li>
-  <li>Check out my <strong>blog</strong> on <a href="https://medium.com/@engombelokanga">Medium</a></li>
-</ul>
+I'm not your "average" developer who works in his basement 10 hours a day
+
+Or solves pointless Leetcode questions to appease and work in Big Tech (Sorry if that offends any devs out there😁)
+
+I've been in the game since I was 10 🎮
+
+I've freelanced...
+
+I'm not afraid to get my hands dirty on building real-end software
+
+Whether it's
+
+🌍 Developing a translation system using ML to translate Swahili to English🇹🇿🏴󠁧󠁢󠁥󠁮󠁧󠁿
+💻 Creating an AI-generated decision-making tool in a team of 4
+🪴 Building an automatic plant watering system in a team of 5
+
+And plenty more in my arsenal ⚔️
+
+I'm a competitor in the Tech space 
+
+Taking part in 5 hackathons, winning 1 🏆
+
+If that all sounds cool, be sure to follow me on my journey!!
 <h2>Tools</h2>
 <h3 align="left">Programming Languages</h3>
 <p align="left">
