@@ -1,28 +1,18 @@
 <h1 align="center">Hi there👋, I'm Engombe😀</h1>
 <h2>About Me</h2>
-I'm not your "average" developer who works in his basement 10 hours a day
+I'm curious about building great technology...
 
-Or solves pointless Leetcode questions to appease and work in Big Tech (Sorry if that offends any devs out there😁)
+I started programming at 10 and it lead me to...
 
-I've been in the game since I was 10 🎮
+💻Building 10+ projects
 
-I've freelanced...
+🏆Competing in 5 programming hackathons
 
-I'm not afraid to get my hands dirty on building real-end software
+📜 Researching machine learning and natural language processing for African languages 🌍
 
-Whether it's
+I currently contribute in open-source, making the iconic Minesweeper game💣and open-science for Cohere Labs on African AI
 
-🌍 Developing a translation system using ML to translate Swahili to English🇹🇿🏴󠁧󠁢󠁥󠁮󠁧󠁿
-💻 Creating an AI-generated decision-making tool in a team of 4
-🪴 Building an automatic plant watering system in a team of 5
-
-And plenty more in my arsenal ⚔️
-
-I'm a competitor in the Tech space 
-
-Taking part in 5 hackathons, winning 1 🏆
-
-If that all sounds cool, be sure to follow me on my journey!!
+If you're a researcher, software engineer or just curious about tech, be sure to follow me to see what I get up to and discover!!
 <h2>Tools</h2>
 <h3 align="left">Programming Languages</h3>
 <p align="left">
